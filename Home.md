@@ -10,4 +10,4 @@ The intersection of all the convex sets that contains the given subset A of Euca
 
 ## Example (for 2-D space)
 Imagine stretching a rubber band so that it surrounds the entire set {\displaystyle S}S and then releasing it, allowing it to contract; when it becomes taut, it encloses the convex hull of {\displaystyle S}S. 
-!Convex hull stretching a rubber band.](https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/ConvexHull.svg/330px-ConvexHull.svg.png)
+![Convex hull by stretching a rubber band.](!Convex hull stretching a rubber band.](https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/ConvexHull.svg/330px-ConvexHull.svg.png))
