@@ -11,5 +11,13 @@ The intersection of all the convex sets that contain the given subset A of Eucli
 ## Example (for 2-D space)
 Imagine stretching a rubber band so that it surrounds the entire set S and then releasing it, allowing it to contract; when it becomes taut, it encloses the convex hull of S. 
 
-[Convex hull by stretching a rubber band.](!Convex hull stretching a rubber band.](https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/ConvexHull.svg/330px-ConvexHull.svg.png))
+
+
+![Convex hull by stretching a rubber band.](https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/ConvexHull.svg/330px-ConvexHull.svg.png)
+
+
+
+
+
+
 
