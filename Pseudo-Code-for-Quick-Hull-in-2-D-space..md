@@ -37,7 +37,7 @@ Assume that there are at least 2 points in the input set S of points
 ![Steps 3-5: Find maximal distance point, ignore points inside triangle and repeat it](https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Quickhull_example6.svg/330px-Quickhull_example6.svg.png)
 
 
-### Keep repating the logic above until no more points are left
+### Keep repeating the logic above until no more points are left
 ![Convex hull using recursing above 2 steps.](https://upload.wikimedia.org/wikipedia/commons/thumb/f/fb/Quickhull_example7.svg/330px-Quickhull_example7.svg.png)
 
 
